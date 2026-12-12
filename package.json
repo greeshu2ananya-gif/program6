@@ -12,3 +12,5 @@
   "devDependencies": {
     "supertest": "^6.3.3",
     "mocha": "^10.2.0"
+  }
+}
