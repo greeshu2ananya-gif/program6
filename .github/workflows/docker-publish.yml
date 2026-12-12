@@ -1,4 +1,3 @@
-
 name: Publish Docker Image
 
 on:
@@ -12,17 +11,19 @@ jobs:
     outputs:
       tags: ${{ steps.meta.outputs.tags }}
       labels: ${{ steps.meta.outputs.labels }}
+
     steps:
       - name: Extract metadata (tags, labels) for Docker
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: ananya2greeshma/prog6
+          images: ananya2greeshma/program6
 
   build_and_push:
     name: Build and Push Docker image
     needs: prepare_metadata
     runs-on: ubuntu-latest
+
     steps:
       - name: Check out the repo
         uses: actions/checkout@v4
